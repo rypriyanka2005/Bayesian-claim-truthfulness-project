@@ -1,0 +1,7 @@
+parameter,estimate
+bias,-0.5667399647426359
+w_history,0.3618582455965964
+w_context,0.5453354049945955
+w_affect,0.16881363318074755
+w_text,0.2138911722235398
+selected_feature_threshold,0.54
